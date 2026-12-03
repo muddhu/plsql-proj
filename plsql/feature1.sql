@@ -1,1 +1,1 @@
-create table  emp
+create table  emp dfeature2
