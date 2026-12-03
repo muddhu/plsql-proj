@@ -1,0 +1,1 @@
+create table emp26(empno number,ename varchar2(10))
